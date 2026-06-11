@@ -1,11 +1,7 @@
 //Eventos principales
 console.log("Bienvenidos a TechEvents CR")
 
-/*
-const -> por defecto
-let -> cuando un valor cambia
-var -> unicamente para explicar codigo antiguo
-*/
+
 
 const nombreEvento = "React Summit Alajuela" //string
 const cuposTotales = 50 // number
@@ -15,7 +11,7 @@ let observacion // undefined
 
 let cuposDisponibles = 35
 cuposDisponibles--
-/* 
+ 
 console.log(cuposDisponibles)
 
 console.log(typeof nombreEvento)
@@ -28,17 +24,17 @@ console.log(
 )
 
 console.log("Operadores matematicos:")
-*/
+ 
 
 let inscritos = 15
 cuposDisponibles = cuposTotales - inscritos
 
-/*console.log("Operadores de comparacion:")
+console.log("Operadores de comparacion:")
 console.log(cuposDisponibles > 0)
 console.log(cuposDisponibles ===35 )
-console.log(cuposDisponibles <= 10 ) */
+console.log(cuposDisponibles <= 10 )  
 
-/* 
+ 
 console.log("Operadores de logicos:")
 if (cuposDisponibles > 0 && activo){
     console.log("El evento permite inscripcion")
@@ -65,7 +61,7 @@ if(cuposDisponibles > 10) {
     console.log("Pocos cupos")
 } else {
     console.log("Evento lleno")
-}*/
+} 
 
 const modalidad = "Presencial"
 
@@ -145,13 +141,6 @@ let may=0;
 let mayorD=0;
 let arr=[]
 let arr2=[]
-console.log("=============================================================")
-console.log("           REPORTE DE EVENTOS - TECHEVENTS CR")
-console.log("=============================================================")
-console.log("total de eventos registrados: "+eventos.length)
-console.log("=============================================================")
-console.log("DETALLE DE EVENTOS")
-console.log("=============================================================")
 
 for( const evento of eventos){
 console.log("Evento : "+evento.nombre)
